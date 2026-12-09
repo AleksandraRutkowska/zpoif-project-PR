@@ -21,7 +21,7 @@ Docelowo aplikacja ma zostać wdrożona publicznie w chmurze, aby ułatwić uży
 6. **Porównywarka cen** – zestawienie cen tego samego filmu w różnych kinach.
 7. **Status dostępności miejsc** – liczba wolnych miejsc oraz status (*Dostępne* / *Ostatnie miejsca* / *Wyprzedane*).
 8. **Przekierowanie do kina** – bezpośredni link do zakupu biletu na stronie wybranego kina (z blokadą przy 0 wolnych miejsc).
-9. **Plan na weekend** – tymczasowa lista ulubionych seansów (bez wymogu logowania).
+9. **Front end** – polecajki filmowe/nowe filmy w kinach.
 10. **Szczegóły filmu** – opis, czas trwania, ocena i dodatkowe informacje o seansie.
 
 ---
